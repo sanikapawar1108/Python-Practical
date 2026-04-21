@@ -1,0 +1,22 @@
+#2lists
+list=['a','b','c','d']
+list2=[1,2,3,4]
+#list operations:
+list.sort()
+print(list)
+list.extend(list2)
+print(list)
+list.insert(2,'s')
+print(list)
+list.append('p')
+print(list)
+list.remove('c')
+print(list)
+list.pop()
+print(list)
+list.reverse()
+print(list)
+print(len(list))
+print(list[2:5])
+list.clear()
+print(list)
